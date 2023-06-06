@@ -7,4 +7,4 @@
 
 [02 - Configuração do Banco de Dados Geográficos](https://youtu.be/xcFrfnXm4vU)
 
-[04 - Configuração do Settings.py](https://youtu.be/J2ZgrlF1gto)
+[03 - Configuração do Settings.py](https://youtu.be/J2ZgrlF1gto)
