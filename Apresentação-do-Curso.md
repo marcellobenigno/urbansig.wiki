@@ -8,3 +8,5 @@
 [02 - Configuração do Banco de Dados Geográficos](https://youtu.be/xcFrfnXm4vU)
 
 [03 - Configuração do Settings.py](https://youtu.be/J2ZgrlF1gto)
+
+[04 - Criando a App Core](https://youtu.be/TduOueSRaJE)
