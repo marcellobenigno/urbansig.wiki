@@ -85,6 +85,9 @@ Dentro da pasta core, cria uma pasta chamada `templates`, em seguida, dentro del
 </html>
 ```
 
+Verifique se a página index rodou no browser:
 
-
+```
+python manage.py runserver
+```
 
