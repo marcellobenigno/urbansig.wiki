@@ -10,3 +10,5 @@
 [03 - Configuração do Settings.py](https://youtu.be/J2ZgrlF1gto)
 
 [04 - Criando a App Core](https://youtu.be/TduOueSRaJE)
+
+[05 - Sistema de Templates](https://youtu.be/2sNr37C3vsM)
