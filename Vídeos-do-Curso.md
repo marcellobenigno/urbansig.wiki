@@ -12,3 +12,5 @@
 [04 - Criando a App Core](https://youtu.be/TduOueSRaJE)
 
 [05 - Sistema de Templates](https://youtu.be/2sNr37C3vsM)
+
+[06 - Ativando os links](https://youtu.be/8lY1GClNQR0)
