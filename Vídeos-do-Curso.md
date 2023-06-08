@@ -16,3 +16,5 @@
 [06 - Ativando os links](https://youtu.be/8lY1GClNQR0)
 
 [07 - Criando as outras Apps](https://youtu.be/8RsLqknwo-k)
+
+[08 - Ajustando o Template do Mapa](https://youtu.be/G4hBG0eJnJI)
