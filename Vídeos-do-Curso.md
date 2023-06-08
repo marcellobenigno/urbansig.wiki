@@ -14,3 +14,5 @@
 [05 - Sistema de Templates](https://youtu.be/2sNr37C3vsM)
 
 [06 - Ativando os links](https://youtu.be/8lY1GClNQR0)
+
+[07 - Criando as outras Apps](https://youtu.be/8RsLqknwo-k)
