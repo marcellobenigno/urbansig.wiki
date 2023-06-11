@@ -22,3 +22,5 @@
 [09 - Ajustando o Template do Cadastro](https://youtu.be/JOyBQ9dePrA)
 
 [10 - Autenticação de Usuários](https://youtu.be/8XNR37vcaOg)
+
+[11 - Implementando o Logout](https://youtu.be/OSCXvT7WRoo)
