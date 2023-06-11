@@ -20,3 +20,5 @@
 [08 - Ajustando o Template do Mapa](https://youtu.be/G4hBG0eJnJI)
 
 [09 - Ajustando o Template do Cadastro](https://youtu.be/JOyBQ9dePrA)
+
+[10 - Autenticação de Usuários](https://youtu.be/8XNR37vcaOg)
