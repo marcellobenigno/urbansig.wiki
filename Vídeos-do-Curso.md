@@ -24,3 +24,5 @@
 [10 - Autenticação de Usuários](https://youtu.be/8XNR37vcaOg)
 
 [11 - Implementando o Logout](https://youtu.be/OSCXvT7WRoo)
+
+[12 - Criando os Modelos Espaciais](https://youtu.be/dZf3gaEcHMs)
