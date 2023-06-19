@@ -28,3 +28,5 @@
 [12 - Criando os Modelos Espaciais](https://youtu.be/dZf3gaEcHMs)
 
 [13 - Carga de Dados](https://youtu.be/WzjUHxRQ2wU)
+
+[14 - GeoServer](https://youtu.be/nzGdah9Tg2g)
