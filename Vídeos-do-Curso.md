@@ -32,3 +32,5 @@
 [14 - GeoServer](https://youtu.be/nzGdah9Tg2g)
 
 [15 - Iniciando a aplicação WebGIS](https://youtu.be/i8beUS-R1VQ)
+
+[16 - Adicionando as camadas WMS](https://youtu.be/jlGfTrCY7H4)
