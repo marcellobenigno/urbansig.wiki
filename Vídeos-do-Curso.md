@@ -34,3 +34,5 @@
 [15 - Iniciando a aplicação WebGIS](https://youtu.be/i8beUS-R1VQ)
 
 [16 - Adicionando as camadas WMS](https://youtu.be/jlGfTrCY7H4)
+
+[17 - Criando o Popup](https://youtu.be/LZYPXAH30XM)
