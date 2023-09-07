@@ -36,3 +36,5 @@
 [16 - Adicionando as camadas WMS](https://youtu.be/jlGfTrCY7H4)
 
 [17 - Criando o Popup](https://youtu.be/LZYPXAH30XM)
+
+[18 - Criando a Listagem dos Lotes com ListView](https://youtu.be/-cEgs_9uyOw)
