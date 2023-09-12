@@ -38,3 +38,5 @@
 [17 - Criando o Popup](https://youtu.be/LZYPXAH30XM)
 
 [18 - Criando a Listagem dos Lotes com ListView](https://youtu.be/-cEgs_9uyOw)
+
+[19 - CreateView e Django Leaflet Forms](https://youtu.be/pu-xm5Su_Vs)
