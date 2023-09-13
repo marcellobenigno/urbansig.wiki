@@ -40,3 +40,5 @@
 [18 - Criando a Listagem dos Lotes com ListView](https://youtu.be/-cEgs_9uyOw)
 
 [19 - CreateView e Django Leaflet Forms](https://youtu.be/pu-xm5Su_Vs)
+
+[20 - Integração do BDG com o QGIS](https://youtu.be/FvwTrMTXutE)
