@@ -42,3 +42,5 @@
 [19 - CreateView e Django Leaflet Forms](https://youtu.be/pu-xm5Su_Vs)
 
 [20 - Integração do BDG com o QGIS](https://youtu.be/FvwTrMTXutE)
+
+[21 - Validação Espacial e sobrescrita do Método Save](https://youtu.be/ZzQurPuRa1M)
